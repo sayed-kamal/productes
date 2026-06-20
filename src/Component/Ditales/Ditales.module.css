@@ -1,0 +1,16 @@
+.Ditales {
+max-width: 400px;
+max-height: 400px;
+}
+.images{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 5px;
+}
+.images img{
+    width: 300px;
+    height: 400px;
+}

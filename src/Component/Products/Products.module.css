@@ -1,0 +1,35 @@
+.Products {
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.product{
+    width: 320px;
+  height: 450px;
+  border: 3px solid turquoise;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: .6s;
+  overflow: hidden;
+  
+}
+.product button{
+  width:95%;
+  color: white;
+  background-color: green;
+  font-size: 15px;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: .6s;
+  position: relative;
+  bottom: -130px;
+  
+}
+.product:hover button{
+    bottom: -30px;
+}
